@@ -1,0 +1,17 @@
+{
+  "name": "FlipRadar AI",
+  "short_name": "FlipRadar",
+  "description": "Marketplace intelligence and resale business management",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0a0c0e",
+  "theme_color": "#0a0c0e",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Analyze a screenshot", "url": "/screenshot" },
+    { "name": "Deal discovery", "url": "/discover" },
+    { "name": "Inventory", "url": "/inventory" }
+  ]
+}
